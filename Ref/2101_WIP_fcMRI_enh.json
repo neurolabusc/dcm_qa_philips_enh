@@ -16,8 +16,9 @@
 	"ProtocolName": "WIP fcMRI",
 	"ScanningSequence": "GR",
 	"SequenceVariant": "SK",
+	"PulseSequenceType": "Gradient Echo",
 	"ScanOptions": "FS",
-	"PulseSequenceName": "FEEPI",
+	"SequenceName": "FEEPI",
 	"ImageType": ["ORIGINAL", "PRIMARY", "T2", "NONE", "MAGNITUDE"],
 	"SeriesNumber": 2101,
 	"AcquisitionTime": "13:39:43.650000",
@@ -35,6 +36,7 @@
 	"EchoTime": 0.03,
 	"RepetitionTime": 1.25923,
 	"MTState": false,
+	"SpoilingState": false,
 	"FlipAngle": 50,
 	"CoilString": "MULTI COIL",
 	"PercentPhaseFOV": 100,
@@ -51,6 +53,8 @@
 	"WaterFatShift": 14.43,
 	"EstimatedEffectiveEchoSpacing": 0.00034368,
 	"EstimatedTotalReadoutTime": 0.0326496,
+	"AcquisitionDuration": 98.165,
+	"NumberOfKSpaceTrajectories": 1,
 	"PixelBandwidth": 2317.23,
 	"PhaseEncodingAxis": "j",
 	"ImageOrientationPatientDICOM": [
@@ -63,5 +67,5 @@
 	"InPlanePhaseEncodingDirectionDICOM": "COL",
 	"BidsGuess": ["func","_acq-SKGRFEEPIp15_run-2101_bold"],
 	"ConversionSoftware": "dcm2niix",
-	"ConversionSoftwareVersion": "v1.0.20260416"
+	"ConversionSoftwareVersion": "v1.0.20260620"
 }

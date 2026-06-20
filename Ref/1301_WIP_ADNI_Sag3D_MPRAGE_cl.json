@@ -16,8 +16,9 @@
 	"ProtocolName": "WIP ADNI_Sag3D MPRAGE",
 	"ScanningSequence": "GR",
 	"SequenceVariant": "MP",
+	"PulseSequenceType": "Gradient Echo",
 	"ScanOptions": "OTHER",
-	"PulseSequenceName": "T1TFE",
+	"SequenceName": "T1TFE",
 	"ImageType": ["ORIGINAL", "PRIMARY", "M", "FFE", "M", "FFE", "MAGNITUDE"],
 	"SeriesNumber": 1301,
 	"AcquisitionTime": "13:00:13.040000",
@@ -51,12 +52,16 @@
 	"PhaseEncodingStepsOutOfPlane": 170,
 	"AcquisitionMatrixPE": 256,
 	"ReconMatrixPE": 256,
+	"ParallelReductionFactorInPlane": 1,
 	"ParallelAcquisitionTechnique": "SENSE",
 	"ParallelReductionFactorOutOfPlane": 2,
 	"WaterFatShift": 1.60117,
 	"EstimatedEffectiveEchoSpacing": 1.44002e-05,
 	"EstimatedTotalReadoutTime": 0.00367206,
+	"AcquisitionDuration": 301.741,
+	"NumberOfKSpaceTrajectories": 1,
 	"PixelBandwidth": 271,
+	"PhaseEncodingAxis": "i",
 	"ImageOrientationPatientDICOM": [
 		-0.03861,
 		0.999252,
@@ -67,5 +72,5 @@
 	"InPlanePhaseEncodingDirectionDICOM": "ROW",
 	"BidsGuess": ["anat","_acq-MPGRT1TFE_run-1301_T1w"],
 	"ConversionSoftware": "dcm2niix",
-	"ConversionSoftwareVersion": "v1.0.20260416"
+	"ConversionSoftwareVersion": "v1.0.20260620"
 }

@@ -16,8 +16,9 @@
 	"ProtocolName": "WIP DTI_S2MB2",
 	"ScanningSequence": "SE",
 	"SequenceVariant": "SK",
+	"PulseSequenceType": "Spin Echo",
 	"ScanOptions": "PFP",
-	"PulseSequenceName": "DwiSE",
+	"SequenceName": "DwiSE",
 	"ImageType": ["ORIGINAL", "PRIMARY", "M", "SE", "M", "SE", "MAGNITUDE"],
 	"SeriesNumber": 2201,
 	"AcquisitionTime": "13:41:42.250000",
@@ -38,6 +39,7 @@
 	"EchoTime": 0.072436,
 	"RepetitionTime": 4.97239,
 	"MTState": false,
+	"SpoilingState": false,
 	"FlipAngle": 90,
 	"CoilString": "MULTI COIL",
 	"PercentPhaseFOV": 100,
@@ -56,6 +58,8 @@
 	"WaterFatShift": 16.9042,
 	"EstimatedEffectiveEchoSpacing": 0.000301659,
 	"EstimatedTotalReadoutTime": 0.0383107,
+	"AcquisitionDuration": 104.677,
+	"NumberOfKSpaceTrajectories": 1,
 	"PixelBandwidth": 2494,
 	"PhaseEncodingAxis": "j",
 	"ImageOrientationPatientDICOM": [
@@ -68,5 +72,5 @@
 	"InPlanePhaseEncodingDirectionDICOM": "COL",
 	"BidsGuess": ["dwi","_acq-SKSEDwiSEp20_run-2201_dwi"],
 	"ConversionSoftware": "dcm2niix",
-	"ConversionSoftwareVersion": "v1.0.20260416"
+	"ConversionSoftwareVersion": "v1.0.20260620"
 }

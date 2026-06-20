@@ -16,8 +16,9 @@
 	"ProtocolName": "WIP SOURCE - 3DpCASL",
 	"ScanningSequence": "SE",
 	"SequenceVariant": "SK",
+	"PulseSequenceType": "Spin Echo",
 	"ScanOptions": "FS",
-	"PulseSequenceName": "GraSE",
+	"SequenceName": "GraSE",
 	"ImageType": ["ORIGINAL", "PRIMARY", "PERFUSION", "NONE", "MAGNITUDE"],
 	"SeriesNumber": 1903,
 	"AcquisitionTime": "13:29:54.440000",
@@ -35,6 +36,7 @@
 	"EchoTime": 0.009,
 	"RepetitionTime": 51,
 	"MTState": false,
+	"SpoilingState": false,
 	"FlipAngle": 90,
 	"CoilString": "MULTI COIL",
 	"PercentPhaseFOV": 100,
@@ -47,9 +49,12 @@
 	"ReconMatrixPE": 96,
 	"ParallelReductionFactorInPlane": 2,
 	"ParallelAcquisitionTechnique": "SENSE",
+	"ParallelReductionFactorOutOfPlane": 1,
 	"WaterFatShift": 2.27249,
 	"EstimatedEffectiveEchoSpacing": 5.45863e-05,
 	"EstimatedTotalReadoutTime": 0.0051857,
+	"AcquisitionDuration": 408,
+	"NumberOfKSpaceTrajectories": 15,
 	"PixelBandwidth": 1947.94,
 	"ImageOrientationPatientDICOM": [
 		0.997399,
@@ -61,5 +66,5 @@
 	"InPlanePhaseEncodingDirectionDICOM": "COL",
 	"BidsGuess": ["perf","_acq-SKSEGraSEp20_run-1903_asl"],
 	"ConversionSoftware": "dcm2niix",
-	"ConversionSoftwareVersion": "v1.0.20260416"
+	"ConversionSoftwareVersion": "v1.0.20260620"
 }

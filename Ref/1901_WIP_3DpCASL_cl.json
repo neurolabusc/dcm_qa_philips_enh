@@ -16,8 +16,9 @@
 	"ProtocolName": "WIP 3DpCASL",
 	"ScanningSequence": "GR",
 	"SequenceVariant": "SK",
+	"PulseSequenceType": "Gradient Echo",
 	"ScanOptions": "FS",
-	"PulseSequenceName": "GraSE",
+	"SequenceName": "GraSE",
 	"ImageType": ["ORIGINAL", "PRIMARY", "PERFUSION", "FFE", "PERFUSION", "FFE"],
 	"SeriesNumber": 1901,
 	"AcquisitionTime": "13:30:52.040000",
@@ -38,6 +39,7 @@
 	"EchoTime": 0.009,
 	"RepetitionTime": 4.25,
 	"MTState": false,
+	"SpoilingState": false,
 	"FlipAngle": 90,
 	"CoilString": "MULTI COIL",
 	"PercentPhaseFOV": 100,
@@ -50,10 +52,14 @@
 	"ReconMatrixPE": 96,
 	"ParallelReductionFactorInPlane": 2,
 	"ParallelAcquisitionTechnique": "SENSE",
+	"ParallelReductionFactorOutOfPlane": 1,
 	"WaterFatShift": 2.27249,
 	"EstimatedEffectiveEchoSpacing": 4.81895e-05,
 	"EstimatedTotalReadoutTime": 0.004578,
+	"AcquisitionDuration": 408,
+	"NumberOfKSpaceTrajectories": 15,
 	"PixelBandwidth": 1948,
+	"PhaseEncodingAxis": "j",
 	"ImageOrientationPatientDICOM": [
 		0.997399,
 		0.0386818,
@@ -64,5 +70,5 @@
 	"InPlanePhaseEncodingDirectionDICOM": "COL",
 	"BidsGuess": ["perf","_acq-SKGRGraSEp20_run-1901_asl"],
 	"ConversionSoftware": "dcm2niix",
-	"ConversionSoftwareVersion": "v1.0.20260416"
+	"ConversionSoftwareVersion": "v1.0.20260620"
 }

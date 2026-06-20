@@ -16,8 +16,9 @@
 	"ProtocolName": "WIP fcMRI Field Mapping",
 	"ScanningSequence": "GR",
 	"SequenceVariant": "SP",
+	"PulseSequenceType": "Spoiled Gradient Echo",
 	"ScanOptions": "FC",
-	"PulseSequenceName": "T1FFE",
+	"SequenceName": "T1FFE",
 	"ImageType": ["ORIGINAL", "PRIMARY", "M", "FFE", "M", "FFE", "MAGNITUDE"],
 	"SeriesNumber": 2001,
 	"AcquisitionTime": "13:37:33.160000",
@@ -51,11 +52,16 @@
 	"PhaseEncodingStepsOutOfPlane": 53,
 	"AcquisitionMatrixPE": 80,
 	"ReconMatrixPE": 80,
+	"ParallelReductionFactorInPlane": 1,
 	"ParallelAcquisitionTechnique": "SENSE",
+	"ParallelReductionFactorOutOfPlane": 1,
 	"WaterFatShift": 0.43087,
 	"EstimatedEffectiveEchoSpacing": 8.37131e-06,
 	"EstimatedTotalReadoutTime": 0.000661334,
+	"AcquisitionDuration": 85.22,
+	"NumberOfKSpaceTrajectories": 4255,
 	"PixelBandwidth": 1008,
+	"PhaseEncodingAxis": "j",
 	"ImageOrientationPatientDICOM": [
 		0.997399,
 		0.0386818,
@@ -66,5 +72,5 @@
 	"InPlanePhaseEncodingDirectionDICOM": "COL",
 	"BidsGuess": ["fmap","_acq-SPGRT1FFE_run-2001_magnitude1"],
 	"ConversionSoftware": "dcm2niix",
-	"ConversionSoftwareVersion": "v1.0.20260416"
+	"ConversionSoftwareVersion": "v1.0.20260620"
 }
