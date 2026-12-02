@@ -40,7 +40,7 @@
 	"RepetitionTime": 0.006501,
 	"MTState": false,
 	"SpoilingState": true,
-	"SpoilingType": "COMBINED",
+	"SpoilingType": "RF",
 	"InversionTime": 0.9,
 	"FlipAngle": 9,
 	"CoilString": "MULTI COIL",

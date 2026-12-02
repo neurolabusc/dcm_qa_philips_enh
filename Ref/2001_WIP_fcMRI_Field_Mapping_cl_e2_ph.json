@@ -41,7 +41,7 @@
 	"RepetitionTime": 0.02,
 	"MTState": false,
 	"SpoilingState": true,
-	"SpoilingType": "COMBINED",
+	"SpoilingType": "RF",
 	"FlipAngle": 10,
 	"CoilString": "MULTI COIL",
 	"PercentPhaseFOV": 100,
